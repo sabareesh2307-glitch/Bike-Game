@@ -1,0 +1,8 @@
+.bike {
+  width: 40px;
+  height: 60px;
+  background: red;
+  position: absolute;
+  bottom: 20px;
+  border-radius: 5px;
+}
